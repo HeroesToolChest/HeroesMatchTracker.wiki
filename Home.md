@@ -6,5 +6,5 @@ Need help installing? Check out the [Installation](/koliva8245/HeroesParserData/
 ## How to Use
 If its your first time using this application, then you'll want to check out the [How to Use](/koliva8245/HeroesParserData/wiki/How-to-Use) page.
 
-## Advanced Pages
+## Info Pages
 These pages will have detailed information about certain aspects of the application.
