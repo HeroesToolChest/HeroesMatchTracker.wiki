@@ -7,3 +7,16 @@ Go to the `Replay` tab and click on `Start`.  Replays will be parsed one by one 
 
 ### Start With Watch
 This does the same thing as start, but will continuously monitor the replays location for new replays and if new ones appear, then those will be parsed right away.
+
+## View Matches
+Now that you've got some relays parsed, you can now view the matches. Lets go to `Last Game` first.
+
+Click on `Refresh` and the last parsed replay match information will be displayed.
+- For now its just talent choices, but more will come later
+
+Now go to `Quick Match` and click on `Refresh`.  This time a table on the right will be filled in, in this case, all the Quick Match games that have been parsed.
+
+Simply click on a row and that match's information will be displayed, just like in the `Last Game` tab.
+
+Along with `Last Game` and `Quick Match`, there is also `Unranked Draft`, `Hero League`, `Team League`, and `Custom Games`.  
+- **Sorry no AI Games**.
