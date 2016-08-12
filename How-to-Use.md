@@ -8,6 +8,8 @@ Go to the `Replay` tab and click on `Start`.  Replays will be parsed one by one 
 ### Start With Watch
 This does the same thing as start, but will continuously monitor the replays location for new replays and if new ones appear, then those will be parsed right away.
 
+### More Information
+For more detailed information about `Replays` visit [(Advanced) Replays](/koliva8245/HeroesParserData/wiki/(Advanced)-Replays).
 ## View Matches
 Now that you've got some relays parsed, you can now view the matches. Lets go to `Last Game` first.
 
