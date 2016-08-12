@@ -13,24 +13,16 @@ Select Where [column] [operator] [Input] | Returns all records where the Where s
 # Data
 All the data is displayed in tables and all the columns will be shown for each table.
 
-## Replays
-
-
-## All Players
-
-## Match Players
-
-## Match Team Bans
-
-## Match Player Talents
-
-## Match Player Score Results
-
-## Match Team Levels
-
-## Match Team Experience
-
-## Match Team Objective
-
-## Match Messages
+Table | Description
+----- | -----------
+Replays | All the saved replays, contains basic information - mapname, replay build and version, length of match
+All Players | All the players in all the replays - battletags, battlenetid, and the amount of times you have seen the player
+Match Players | Displays the players that played in a match - character, character level, is autoselect, is silenced, is the winner, their mount and skin
+Match Team Bans | Bans that were picked out for the match
+Match Player Talents | Talents players picked for the match and the time they selected the talent
+Match Player Score Results | Player statistics for the match - kills, takedowns, assists, deaths, different types of damage, healing, experience gained, time spent dead
+Match Team Levels | Time at which the teams hit a certain level
+Match Team Experience | Time at which teams gained experience - experience includes creep, hero, minion, structure, and trickle experience
+Match Team Objective | Time at which objectives occurred
+Match Messages | Messages that occurred in a match - messages includes chat, pings, abilities
 
