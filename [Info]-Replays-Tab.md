@@ -36,7 +36,7 @@ PTRRegion | Failed, nothing saved
 ## Failed Replays Log File
 There is a failed replays log file `FailedReplays.txt` that is created in 
 ```
-%Path%\HeroesParserData\app-<Version>\logs
+%LocalAppData%\HeroesParserData\app-<Version>\logs
 ```
 This file records the name of the replay and the status of the failed replays.
 
