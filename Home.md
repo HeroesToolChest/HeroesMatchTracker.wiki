@@ -8,3 +8,6 @@ If its your first time using this application, then you'll want to check out the
 
 ## Info Pages
 These pages will have detailed information about certain aspects of the application.
+
+## Advanced Pages
+These pages have information geared more toward developers.
