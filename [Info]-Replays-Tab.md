@@ -1,7 +1,8 @@
 ## Replays
 Clicking on `Start` or `Start With Watch` will start the replay parsing.
 - The application will scan the given replay location directory for replays
-  - The table will only be populated with replays that are the same or greater date than the last parsed replay saved in the database
+  - The table will only be populated with replays that are the same or greater date and time than the last parsed replay saved in the database **if the replay file has not been edited or copied**.
+  - The replay file's creation date (when Windows created the file) is compared to the replay file's timestamp (the date and time that's saved into the replay).  Editing or copying the file to a new location changes the creation date (a later date and time than the timestamp).
 - Will be parsed one by one (single threaded)
 - Parsed by the date of the replays file in ascending order
 
