@@ -10,7 +10,7 @@ Go to the `Replay` tab and click on `(Re)Scan`. This will scan the default direc
 For more detailed information about `Replays` and all its functionality, visit [[Info] Replays Tab](/koliva8245/HeroesParserData/wiki/(Advanced)-Replays).
 
 ## View Matches
-Now that you've got some relays parsed you can now view the matches. Lets go to `Latest 30 Matches` first.
+Now that you've got some relays parsed you can now view the matches. Lets go to `30 Latest Matches` first.
 
 Click on `Refresh` and the grid below the button will be populated up to 30 of your matches.  Click on the first row and the table `Talents` will be filled in. 
 - You can also view the score summary by clicking on the `Score' expander
