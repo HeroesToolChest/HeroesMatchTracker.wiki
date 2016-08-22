@@ -1,7 +1,7 @@
 # Replays
 Clicking on `Re(Scan)` and then `Start` will start the replay parsing.
 - The application will scan the given `Replays Location` directory and subdirectories for replays
-- The table will only be populated with replays that are the same or greater date and time than the latest parsed replay as given in `Latest Parsed Replay Date/Time`
+- By the defaulted option `Latest Parsed Replay Date/Time`, the table will only be populated with replays that are the same or greater date and time than the latest parsed replay.
 - Will be parsed one by one
 - Parsed by the last modified date of the replays file in ascending order
 
@@ -37,8 +37,11 @@ The date and time that is used in `Re(Scan)` to determine if a replay should app
 - `Default` will set the date/time to the latest parsed replay in the database
 - `Clear` will set the date/time to year 1
 
+### Last Parsed Replay Date/Time
+Same as above in `Latest Parsed`, but instead it's the last parsed replay.
+
 ## Fast Parse
-Parses the relays in the table at a faster rate. It is only recommended to use `Fast Parse` if your willing to wait until all the replays in the table are parsed. The replays will be parsed out of order, so the `Latest Parsed Replay Date/Time` will show the latest parsed replay at all times.
+Parses the relays in the table at a faster rate. It is only recommended to use `Fast Parse` if your willing to wait until all the replays in the table are parsed. The replays will be parsed out of order, so the `Latest Parsed Replay Date/Time` and `Last Parsed Replay Date/Time` will be incorrect.
 - Select the number of threads to use before clicking `Start`
 - Maximum is 1 less than the total threads on your computer
 - Minimum is 3
@@ -46,7 +49,7 @@ Parses the relays in the table at a faster rate. It is only recommended to use `
 - Does not work with `Auto Scan on Start`
 - Disabled for computer with less than 4 threads
 - Replays parsed out of order
-- Will need to adjust the `Last Parsed Replay Date/Time` if process is interrupted or stopped
+- Will need to adjust the `Last/Latest Parsed Replay Date/Time` if process is interrupted or stopped
 
 # Status
 There are 13 different statuses.  For the most part you will see `Saved`.
