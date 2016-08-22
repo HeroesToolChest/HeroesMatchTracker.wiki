@@ -1,24 +1,20 @@
 ## Parsing Replays
 On the first run, there is nothing to view since there are no replays stored in the database. So you'll need to parse some replays.
 
-Go to the `Replay` tab and click on `Start`.  Replays will be parsed one by one until finished.
+Go to the `Replay` tab and click on `(Re)Scan`. This will scan the default directory for all the replay files. Then click on `Start`.  Replays will be parsed one by one until finished.
 - The default location is for replays is `C:\Users\<user>\Documents\Heroes of the Storm\Accounts`
 - This will search all subdirectories, so pretty much all the accounts
-
-### Start With Watch
-This does the same thing as start, but will continuously monitor the replays location for new replays and if new ones appear, then those will be parsed right away.
+- No need to wait until its finished parsing all the replays, you may use other parts of the application
 
 ### More Information
-For more detailed information about `Replays` visit [[Info] Replays Tab](/koliva8245/HeroesParserData/wiki/(Advanced)-Replays).
+For more detailed information about `Replays` and all its functionality, visit [[Info] Replays Tab](/koliva8245/HeroesParserData/wiki/(Advanced)-Replays).
+
 ## View Matches
-Now that you've got some relays parsed, you can now view the matches. Lets go to `Last Game` first.
+Now that you've got some relays parsed you can now view the matches. Lets go to `Latest 30 Matches` first.
 
-Click on `Refresh` and the last parsed replay match information will be displayed.
-- For now its just talent choices, but more will come later
+Click on `Refresh` and the grid below the button will be populated up to 30 of your matches.  Click on the first row and the table `Talents` will be filled in. 
+- You can also view the score summary by clicking on the `Score' expander
+- If available, `Hero Bans` and `Observers` will show as well
 
-Now go to `Quick Match` and click on `Refresh`.  This time a table on the right will be filled in, in this case, all the Quick Match games that have been parsed.
-
-Simply click on a row and that match's information will be displayed, just like in the `Last Game` tab.
-
-Along with `Last Game` and `Quick Match`, there is also `Unranked Draft`, `Hero League`, `Team League`, and `Custom Games`.  
+You can also go to the 'Game Modes' tab and view `Quick Match`, `Unranked Draft`, `Hero League`, `Team League`, and `Custom Games`.  
 - **Sorry no AI Games**.
