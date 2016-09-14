@@ -7,7 +7,7 @@ Go to the `Replay` tab and click on `(Re)Scan`. This will scan the default direc
 - No need to wait until its finished parsing all the replays, you may use other parts of the application
 
 ### More Information
-For more detailed information about `Replays` and all its functionality, visit [[Info] Replays Tab](/koliva8245/HeroesParserData/wiki/[Info]-Replays).
+For more detailed information about `Replays` and all its functionality, visit [[Info] Replays Tab](/koliva8245/HeroesParserData/wiki/%5BInfo%5D-Replays-Tab).
 
 ## View Matches
 Now that you've got some relays parsed you can now view the matches. Lets go to `30 Latest Matches` first.
