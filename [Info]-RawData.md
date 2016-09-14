@@ -17,6 +17,7 @@ Table | Description
 ----- | -----------
 Replays | All the saved replays, contains basic information - mapname, replay build and version, length of match
 All Players | All the players in all the replays - battletags, battlenetid, and the amount of times you have seen the player
+Players Heroes | All the player's heroes and if they are able to use such hero
 Match Players | Displays the players that played in a match - character, character level, is autoselect, is silenced, is the winner, their mount and skin
 Match Team Bans | Bans that were picked out for the match
 Match Player Talents | Talents players picked for the match and the time they selected the talent
@@ -25,4 +26,5 @@ Match Team Levels | Time at which the teams hit a certain level
 Match Team Experience | Time at which teams gained experience - experience includes creep, hero, minion, structure, and trickle experience
 Match Team Objective | Time at which objectives occurred
 Match Messages | Messages that occurred in a match - messages includes chat, pings, abilities
+Match Awards | Awards that were given out at the end of the match
 
