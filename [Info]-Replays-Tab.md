@@ -40,23 +40,12 @@ The date and time that is used in `Re(Scan)` to determine if a replay should app
 ### Last Parsed Replay Date/Time
 Same as above in `Latest Parsed`, but instead it's the last parsed replay.
 
-## Fast Parse
-Parses the relays in the table at a faster rate. It is only recommended to use `Fast Parse` if your willing to wait until all the replays in the table are parsed. The replays will be parsed out of order, so the `Latest Parsed Replay Date/Time` and `Last Parsed Replay Date/Time` will be incorrect.
-- Select the number of threads to use before clicking `Start`
-- Maximum is 1 less than the total threads on your computer
-- Minimum is 3
-- Does not work with `Watch`
-- Does not work with `Auto Scan on Start`
-- Disabled for computer with less than 4 threads
-- Replays parsed out of order
-- Will need to adjust the `Last/Latest Parsed Replay Date/Time` if process is interrupted or stopped
-
 # Status
 There are 13 different statuses.  For the most part you will see `Saved`.
 - `SqlException` means that there is most likely a bug in my code
-- `Exception` means that there is a bug in the parser
+- `Exception` means that there is a bug in the parser, outdated database, or bug in my code
 - `ComputerPlayerFound`, `Incomplete`, `TryMeMode`, `UnexpectedResult`, `PreAlphaWipe`, `FileSizeTooLarge`, and `PTRRegion` means that the replay is unsupported by the parser and there is nothing to worry about
-- `FileNotFound` should never be shown
+- `FileNotFound` means that the file existed when the scan initiated but has since been moved or deleted
 
 Status | Description
 ------ | -----------
