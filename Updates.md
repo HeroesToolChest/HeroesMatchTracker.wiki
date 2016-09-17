@@ -3,3 +3,5 @@ This application uses [Squirrel.Windows](https://github.com/Squirrel/Squirrel.Wi
 - You will be given a prompt about the update
 - Close the application to finish the update
 - Reopen and enjoy 
+
+**Note: If you manually download and install a newer version, it will delete your database.  So always use the auto-updater or backup your database.**
