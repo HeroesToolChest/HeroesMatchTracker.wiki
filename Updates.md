@@ -4,7 +4,7 @@ This application uses [Squirrel.Windows](https://github.com/Squirrel/Squirrel.Wi
 - Close the application to finish the update
 - Reopen and enjoy 
 
-**Note: If you manually download and install a newer version, it will delete your database.  So always use the auto-updater or backup your database.** 
+**Note: If you manually download and install a newer version, it will delete your database.  So always use the auto-updater or backup your database. The database is located at** 
 ```
-The database is located at %LocalAppData\HeroesParserData\app-<Version>\Database\HeroesParserData.db
+%LocalAppData\HeroesParserData\app-<Version>\Database\HeroesParserData.db
 ```
