@@ -28,7 +28,7 @@ Allows you to select your own replays to be parsed.
 
 ### Replays Location
 The directory for the `Re(Scan)` to scan for replay files.  
-- All subdirectories will also be scanned
+- If the checkbox `Include Subdirectories` is checked then all subdirectories will be scanned
 
 ### Latest Parsed Replay Date/Time
 The date and time that is used in `Re(Scan)` to determine if a replay should appear in the table
