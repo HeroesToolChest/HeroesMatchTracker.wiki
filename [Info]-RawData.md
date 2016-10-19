@@ -17,7 +17,7 @@ Table | Description
 ----- | -----------
 Replays | All the saved replays, contains basic information - mapname, replay build and version, length of match
 All Players | All the players in all the replays - battletags, battlenetid, and the amount of times you have seen the player
-Renamed Players | Old player names that have since changed
+Renamed Players | Old player battletags that have since changed
 Players Heroes | All the player's heroes and if they are able to use such hero
 Match Players | Displays the players that played in a match - character, character level, is autoselect, is silenced, is the winner, their mount and skin
 Match Team Bans | Bans that were picked out for the match
