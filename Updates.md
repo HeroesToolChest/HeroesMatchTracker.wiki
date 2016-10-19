@@ -7,3 +7,8 @@ This application uses [Squirrel.Windows](https://github.com/Squirrel/Squirrel.Wi
 ```
 %LocalAppData\HeroesParserData\app-<Version>\Database\HeroesParserData.db
 ```
+
+Starting with version 1.2.0, your database will be automatically backup to 
+```
+%LocalAppData\HeroesParserData\BackupDatabases\HeroesParserData.db
+```
