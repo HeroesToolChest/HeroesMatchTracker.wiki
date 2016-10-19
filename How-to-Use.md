@@ -13,8 +13,8 @@ For more detailed information about `Replays` and all its functionality, visit [
 Now that you've got some relays parsed you can now view the matches. Lets go to `30 Latest Matches` first.
 
 Click on `Refresh` and the grid below the button will be populated up to 30 of your matches.  Click on the first row and the table `Talents` will be filled in. 
-- You can also view the score summary by clicking on the `Score' expander
+- You can also view the score summary by clicking on the `Score Summary` expander
 - If available, `Hero Bans`, `Observers`, `Team Chat` will show as well
 
-You can also go to the 'Game Modes' tab and view `Quick Match`, `Unranked Draft`, `Hero League`, `Team League`, and `Custom Games`.  
+You can also go to the `Game Modes` tab and view `Quick Match`, `Unranked Draft`, `Hero League`, `Team League`, and `Custom Games`.  
 - **Sorry no AI Games**.
