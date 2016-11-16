@@ -10,6 +10,7 @@ To use the Statistics tabs you first need to set your `BattleTag` in the setting
 - View individual stats for each selected hero
 - For each game mode, view winrates, kills, deaths, siege damage, hero damage, and more
 - Match awards awarded
+- Talent picks and winrates
 
 ##Game Modes
 - View wins, losses, win percentages for each hero for every game mode
