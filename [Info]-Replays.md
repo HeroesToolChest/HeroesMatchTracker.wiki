@@ -41,11 +41,13 @@ The date and time that is used in `Re(Scan)` to determine if a replay should app
 Same as above in `Latest Parsed`, but instead it's the last parsed replay.
 
 # Status
-There are 13 different statuses.  For the most part you will see `Saved`.
-- `SqlException` means that there is most likely a bug in my code
-- `Exception` means that there is a bug in the parser, outdated database, or bug in my code
-- `ComputerPlayerFound`, `Incomplete`, `TryMeMode`, `UnexpectedResult`, `PreAlphaWipe`, `FileSizeTooLarge`, and `PTRRegion` means that the replay is unsupported by the parser and there is nothing to worry about
-- `FileNotFound` means that the file existed when the scan initiated but has since been moved or deleted
+There are 15 different statuses.  For the most part you will see `Saved`.
+- `ParserException`: The parser failed to parse the replay.
+- `NotYetSupported`: The parser failed to parse a new replay build. The parser is out of date
+- `SqlException`: There is most likely a bug in my code
+- `Exception`: There is a bug in the parser, outdated database, or bug in my code
+- `ComputerPlayerFound`, `Incomplete`, `TryMeMode`, `UnexpectedResult`, `PreAlphaWipe`, `FileSizeTooLarge`, and `PTRRegion`: The replay is unsupported by the parser and there is nothing to worry about
+- `FileNotFound`: The file existed when the scan initiated but has since been moved or deleted
 
 Status | Description
 ------ | -----------
@@ -62,6 +64,8 @@ FileNotFound | Failed, nothing saved
 PreAlphaWipe | Failed, nothing saved
 FileSizeTooLarge | Failed, nothing saved
 PTRRegion | Failed, nothing saved
+NotYetSupported | Failed, nothing saved
+ParserException | Failed, nothings saved
 
 ## Failed Replays Log File
 There is a failed replays log file `FailedReplays.txt` that is created in 
