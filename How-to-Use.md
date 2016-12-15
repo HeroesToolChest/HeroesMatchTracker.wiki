@@ -10,11 +10,15 @@ Go to the `Replays` tab and click on `(Re)Scan`. This will scan the default dire
 For more detailed information about `Replays` and all its functionality, visit [[Info] Replays Tab](/koliva8245/HeroesParserData/wiki/%5BInfo%5D-Replays).
 
 ## View Matches
-Now that you've got some relays parsed you can now view the matches. Lets go to `30 Latest Matches` first.
+Now that you've got some relays parsed you can now view the matches. Lets go to `Game Modes` tab first.
 
-Click on `Refresh` and the grid below the button will be populated up to 30 of your matches.  Click on the first row and the table `Talents` will be filled in. 
-- You can also view the score summary by clicking on the `Score Summary` expander
+You will be on the `All Matches` tab by default. Click on `Search` for now and the grid will be fill with all your matches.  Click on the first row and to the right of the table, the Overview will show the players of both teams. 
+
+Now click on `View Match Summary` below the Overview to view all the details about the match.
+- You will be able to view Talents, Stats, Advanced Stats, and even some Graphs
 - If available, `Hero Bans`, `Observers`, `Team Chat` will show as well
 
-You can also go to the `Game Modes` tab and view `Quick Match`, `Unranked Draft`, `Hero League`, `Team League`, and `Custom Games`.  
+To get out of the Match Summary click on the arrow on the top right, right next to Match Summary
+
+You can also go to the other game mode tabs and view `Quick Match`, `Unranked Draft`, `Hero League`, `Team League`, `Brawl` and `Custom Games`.  
 - **Sorry no AI Games**.
