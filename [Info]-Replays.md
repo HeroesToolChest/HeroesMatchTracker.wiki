@@ -1,3 +1,5 @@
+Here you will be able to parse and save your replays the database.  Also available is a HOTS Logs uploader if you wish to upload your replays to the site hotslogs.com.
+
 # Replays
 Clicking on `Re(Scan)` and then `Start` will start the replay parsing.
 - The application will scan the given `Replays Location` directory and subdirectories for replays
@@ -74,3 +76,5 @@ There is a failed replays log file `FailedReplays.txt` that is created in
 ```
 This file records the name of the replay and the status of the failed replays.
 
+# HOTS Logs Uploader
+To enable the uploader, check the `Enable Uploader` option.
