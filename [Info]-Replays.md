@@ -79,6 +79,8 @@ This file records the name of the replay and the status of the failed replays.
 
 # HOTS Logs Uploader
 To enable the uploader, check the `Enable Uploader` option.
+- Replays will only be uploaded if the replay was successfully saved to the database
+- You may stop/start the upload feature at any time when parsing replays
 
 ### Latest Parsed Replay Date/Time
 Same as above in the parsing options.
@@ -86,3 +88,16 @@ Same as above in the parsing options.
 
 ### Last Parsed Replay Date/Time
 Same as above in the parsing options.
+
+# Status
+There are 7 different statuses for the HOTS Logs upload.
+
+Status | Description
+------ | -----------
+Success | Uploaded successful
+Duplicate | Already uploaded
+Failed | Uploaded, but not a supported replay
+UploadError | Could not upload
+Maintenance | hotslogs.com is under maintenance
+Uploading | In process of uploading 
+FileNotFound | Could not retrieve the status from hotslogs.com
