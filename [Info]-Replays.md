@@ -38,6 +38,7 @@ The date and time that is used in `Re(Scan)` to determine if a replay should app
 - You can set your own date/time using `Set`
 - `Default` will set the date/time to the latest parsed replay in the database
 - `Clear` will set the date/time to year 1
+- Note: You can only have one Scan Date/Time Options checked. It is recommended to have the `Latest Uploaded Replay` option check in the HOTS Logs Uploader section if you are uploading replays.
 
 ### Last Parsed Replay Date/Time
 Same as above in `Latest Parsed`, but instead it's the last parsed replay.
@@ -78,3 +79,10 @@ This file records the name of the replay and the status of the failed replays.
 
 # HOTS Logs Uploader
 To enable the uploader, check the `Enable Uploader` option.
+
+### Latest Parsed Replay Date/Time
+Same as above in the parsing options.
+- Note: You can only have one Scan Date/Time Options checked. It is recommended to have the `Latest Uploaded Replay` option check in the HOTS Logs Uploader section if you are uploading replays.
+
+### Last Parsed Replay Date/Time
+Same as above in the parsing options.
