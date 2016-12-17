@@ -16,7 +16,7 @@ If the issue is about any type of images not showing (such as talents), you will
 
 There should be four folders, `Heroes`, `HomeScreens`, `MapBackgrounds`, and `MatchAwards`
 
-In the `Heroes` folder, there should be folders with build numbers (47479, 47903, 48027, etc...) and in each of those folder should be xml files of the Heroes and two text files, like the image below shows
+In the `Heroes` folder, there should be folders with build numbers (47479, 47903, 48027, etc...) and in each of those folder should be xml files of the Heroes and two text files (the number of xml files depends on the number of heroes for that build), like the image below shows
 ![eLog1](http://i.imgur.com/YDNkxdl.png)
 
 In the 'HomeScreens' folder, there should be one file called `HomeScreens.xml`.
