@@ -24,7 +24,7 @@ In the 'HomeScreens' folder, there should be one file called `HomeScreens.xml`.
 In the `MapBackgrounds', there should be xml files with all the maps.
 ![eLog2](http://i.imgur.com/UTPahic.png)
 
-In the 'MatchAwards` folder, there should be xml files with all the awards.
+In the 'MatchAwards` folder, there should be xml files with all the awards (the number of xml files depends on the amount of awards for that build).
 ![eLog2](http://i.imgur.com/V0LpRJ6.png)
 
 
