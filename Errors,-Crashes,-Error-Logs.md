@@ -22,7 +22,7 @@ In the `Heroes` folder, there should be folders with build numbers (47479, 47903
 In the 'HomeScreens' folder, there should be one file called `HomeScreens.xml`.
 
 In the `MapBackgrounds', there should be xml files with all the maps.
-![eLog2](http://i.imgur.com/wPaMYx6.png)
+![eLog2](http://i.imgur.com/UTPahic.png)
 
 In the 'MatchAwards` folder, there should be xml files with all the awards.
 ![eLog2](http://i.imgur.com/V0LpRJ6.png)
