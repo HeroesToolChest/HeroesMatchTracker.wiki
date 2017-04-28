@@ -7,14 +7,14 @@ Clicking on `Re(Scan)` and then `Start` will start the replay parsing.
 - Will be parsed one by one
 - Parsed by the last modified date of the replays file in ascending order
 
-###Re(Scan)
+### Re(Scan)
 Scans the `Replays Location` directory and all of its subdirectories for replay files
 - The table will be populated in ascending order in the order of the last modified date of the replay files
 
-###Start
+### Start
 Parses all replays in the table by the date in ascending order one by one until done or stopped.
 
-###Stop
+### Stop
 Stops the current parsing.  
 
 ### Watch
@@ -23,6 +23,9 @@ If checked, the `Replays Location` directory will be periodically scanned for ne
 
 ### Auto Scan on Start
 If checked, clicking on `Start` will perform a `Re(Scan)` automatically and then start the parsing
+
+### Auto Start on Startup
+When the application starts up, a `Start` will be performed. Its recommend to have `Auto Scan on Start` checked as well.
 
 ### Manually Select Files
 Allows you to select your own replays to be parsed.
@@ -58,6 +61,7 @@ Success | Replay successfully parsed
 Saved | Replay data saved in database
 Duplicate | Replay already found in database
 SqlException | Parsed, but failed to save in database
+Translation | Parsed, but did not save in the database
 Exception | Failed, nothing saved
 ComputerPlayerFound | Failed, nothing saved
 Incomplete | Failed, nothing saved
@@ -73,7 +77,7 @@ ParserException | Failed, nothings saved
 ## Failed Replays Log File
 There is a failed replays log file `FailedReplays.txt` that is created in 
 ```
-%LocalAppData%\HeroesParserData\app-<Version>\logs
+%LocalAppData%\HeroesMatchTracker\app-<Version>\logs
 ```
 This file records the name of the replay and the status of the failed replays.
 
