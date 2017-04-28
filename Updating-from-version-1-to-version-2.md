@@ -6,7 +6,10 @@ Heroes Match Tracker must be manually download from the releases page.
 
 ## Migrating your Database
 You can continue to use your database from version 1, however it will take a few steps to get the database moved over to version 2.
-
+```
+Please perform these steps before starting Heroes Match Tracker for the first time.
+If already started then delete the Databases folder in %LocalAppData%\HeroesMatchTracker
+```
 1. Open up the HeroesParserData directory at `%LocalAppData%\HeroesParserData` (which is `C:\Users\<user>\AppData\Local\HeroesParserData` in case you don't know)
 
 2. Open up the latest version folder of the application that you have (most likely it will be `app-1.5.9`)
