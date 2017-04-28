@@ -1,5 +1,3 @@
-# --> CURRENTLY UPDATING FOR VERSION 2 <--
-
 ## Installation
 Need help installing? Check out the [Installation](/koliva8245/HeroesParserData/wiki/Installation) page.
 
