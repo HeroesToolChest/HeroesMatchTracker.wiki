@@ -1,4 +1,4 @@
-To use the Statistics tabs you first need to set your `BattleTag` in the settings menu. After that you can view your personal statistics.
+To use the Statistics tabs you first need to set your `BattleTag`. In the top right of the application click on `No BattleTag Set`, a dropdown will appear. Click on `Profile`. A window will appear where you can set your BattleTag.
 
 ## Individual Heroes
 - View individual stats for selected hero and season
