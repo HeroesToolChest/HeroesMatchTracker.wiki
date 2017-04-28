@@ -10,4 +10,4 @@ If it's your first time using this application, then you'll want to check out th
 These pages will have detailed information about certain aspects of the application.
 
 ## Advanced Pages
-These pages have information geared more toward developers.
+These pages have information geared more toward developers and will be a place for me to document things.
