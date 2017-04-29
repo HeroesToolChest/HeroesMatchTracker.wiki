@@ -51,6 +51,7 @@ There are 15 different statuses.  For the most part you will see `Saved`.
 - `ParserException`: The parser failed to parse the replay.
 - `NotYetSupported`: The parser failed to parse a new replay build. The parser is out of date
 - `SqlException`: There is most likely a bug in my code
+- `TranslationException`: Hero name or Map name failed to translate. Check out [[Non-English Clients|Non-English-Clients]]
 - `Exception`: There is a bug in the parser, outdated database, or bug in my code
 - `ComputerPlayerFound`, `Incomplete`, `TryMeMode`, `UnexpectedResult`, `PreAlphaWipe`, `FileSizeTooLarge`, and `PTRRegion`: The replay is unsupported by the parser and there is nothing to worry about
 - `FileNotFound`: The file existed when the scan initiated but has since been moved or deleted
@@ -61,7 +62,7 @@ Success | Replay successfully parsed
 Saved | Replay data saved in database
 Duplicate | Replay already found in database
 SqlException | Parsed, but failed to save in database
-TranslationException | Parsed, but did not save in the database
+[[TranslationException|Non-English-Clients]] | Parsed, but did not save in the database
 Exception | Failed, nothing saved
 ComputerPlayerFound | Failed, nothing saved
 Incomplete | Failed, nothing saved
