@@ -61,7 +61,7 @@ Success | Replay successfully parsed
 Saved | Replay data saved in database
 Duplicate | Replay already found in database
 SqlException | Parsed, but failed to save in database
-Translation | Parsed, but did not save in the database
+TranslationException | Parsed, but did not save in the database
 Exception | Failed, nothing saved
 ComputerPlayerFound | Failed, nothing saved
 Incomplete | Failed, nothing saved
