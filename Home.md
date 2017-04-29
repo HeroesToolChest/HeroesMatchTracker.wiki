@@ -1,8 +1,8 @@
 ## Installation
-Need help installing? Check out the [Installation](/koliva8245/HeroesParserData/wiki/Installation) page.
+Need help installing? Check out the [[Installation|Installation]] page.
 
 ## How to Use
-If it's your first time using this application, then you'll want to check out the [How to Use](/koliva8245/HeroesParserData/wiki/How-to-Use) page.
+If it's your first time using this application, then you'll want to check out the [[How to Use|How-to-Use]] page.
 
 ## Info Pages
 These pages will have detailed information about certain aspects of the application.
