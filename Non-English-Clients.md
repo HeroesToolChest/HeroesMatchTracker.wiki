@@ -1,4 +1,4 @@
-For non-English clients, when parsing you may come across a `TranslationException` for a replay. That means either a Hero name or a Map name (most likely this) could not be translated to its English equivalent.
+For non-English HOTS clients, when parsing you may come across a `TranslationException` for a replay. That means either a Hero name or a Map name (most likely this) could not be translated to its English equivalent.
 
 To find the culprit, check out the log file TranslationReplays.txt in the Logs folder at 
 ```
