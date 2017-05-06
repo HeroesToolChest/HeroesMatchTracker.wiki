@@ -15,6 +15,8 @@ The file will list the Map and Heroes names and whether it could translate the n
 ## Manually Updating Language Translations
 There is no need to wait for an update if you want those `TranslationException` replays to be parsed.  You can add the translations yourself.
 
+**Please note that this only applies if the Hero or map exists already in the application (although you could create the necessary xml files if you wanted too)**
+
 Open up the `Xml` folder at 
 ```
 %LocalAppData%\HeroesMatchTracker\app-<2.x.x>\Xml
