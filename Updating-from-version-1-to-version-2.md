@@ -1,6 +1,6 @@
 Heroes Parser Data 1.5.9 is the last release for version 1 of the application. For version 2, the application has been renamed to Heroes Match Tracker. 
 
-**Version 1 (Heroes Parser Data) will NOT update to version 2 (Heroes Match Tracker)**.
+**Version 1 (Heroes Parser Data) will NOT CORRECTLY update to version 2 (Heroes Match Tracker)**.
 
 Heroes Match Tracker must be manually download from the releases page.
 
