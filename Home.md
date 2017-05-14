@@ -7,5 +7,5 @@ If it's your first time using this application, then you'll want to check out th
 ## Info Pages
 These pages will have detailed information about certain aspects of the application.
 
-## Advanced Pages
+## Dev Pages
 These pages have information geared more toward developers and will be a place for me to document things.
