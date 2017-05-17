@@ -7,7 +7,7 @@ To find the culprit, check out the log file TranslationReplays.txt in the Logs f
 
 The file will list the Map and Heroes names and whether it could translate the names correctly.  
 - If its [Good] then it is a supported translation
-- If its [Auto], then the Hero name was automatically translated through its talents
+- If its [Auto], then the Hero/Map name was automatically translated through its talents or map objectives
 - If its [Unknown], then this is what caused the translation exception
 
 **It is highly recommended to create an [issue](koliva8245/HeroesMatchTracker/issues) and let me know the [Auto] and [Unknown] names so I can get those added for future version of the application.**
