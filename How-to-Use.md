@@ -23,4 +23,4 @@ Now click on the `View Match Summary` button to view all the details about the m
 
 To get out of the Match Summary click on the arrow on the top left.
 
-That's it for the basics of the application. You probably want to set your battle tag to access more features.  To do so, in the top right of the application click on `No BattleTag Set`, a dropdown will appear. Click on `Profile`. A window will appear where you can set your BattleTag.
+That's it for the basics of the application. You probably want to set your battle tag to access more features.  To do so, in the top right of the application click on `No BattleTag Set`, a dropdown will appear. Click on `Profiles`. A window will appear where you can create multiple profiles and set your BattleTag.
