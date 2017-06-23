@@ -28,9 +28,9 @@ The two folders that are important are `Heroes` and `MapBackgrounds`
 - Inside the `Heroes` folder, open up `Heroes.xml`
 - Search for the Hero name
 - Inside the tag `<Aliases></Aliases>`, add your Hero name for your HOTS client's language (these are comma delimited, so add a comma before the name you're adding)
-- Save the file and your done
+- Save the file and restart the application
 
 ### Updating Map Names
 - Inside the `MapBackgrounds` folder, open the corresponding xml map file that could not translate
 - Inside the tag `<Aliases></Aliases>`, add your Map name for your HOTS client's language (these are comma delimited, so add a comma before the name you're adding)
-- Save the file and your done
+- Save the file and restart the application
