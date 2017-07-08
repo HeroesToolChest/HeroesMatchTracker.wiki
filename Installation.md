@@ -7,4 +7,4 @@
   ```
  That's `C:\Users\<user>\AppData\Local\HeroesMatchTracker` in case your wondering and a shortcut will be created on your desktop.
 
-3. Application will start up automatically, so your ready to go.
+3. Application will start up automatically, so you're ready to go.
