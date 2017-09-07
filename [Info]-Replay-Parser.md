@@ -1,4 +1,4 @@
-Here you will be able to parse and save your replays the database.  Also available is a HOTS Logs uploader if you wish to upload your replays to the site hotslogs.com.
+Here you will be able to parse and save your replays the database.  Also available is a [HOTS Logs uploader](https://www.hotslogs.com/Default) and a [HotsApi](http://hotsapi.net/) uploader.
 
 # Replays
 Clicking on `Re(Scan)` and then `Start` will start the replay parsing.
@@ -41,7 +41,7 @@ The date and time that is used in `Re(Scan)` to determine if a replay should app
 - You can set your own date/time using `Set`
 - `Default` will set the date/time to the latest parsed replay in the database
 - `Clear` will set the date/time to year 1
-- Note: You can only have one Scan Date/Time Options checked. It is recommended to have the `Latest Uploaded Replay` option check in the HOTS Logs Uploader section if you are uploading replays.
+- Note: You can only have one Scan Date/Time Options checked. It is recommended to have a `Latest Uploaded Replay` option check in one of the uploader sections if you are uploading replays.
 
 ### Last Parsed Replay Date/Time
 Same as above in `Latest Parsed`, but instead it's the last parsed replay.
@@ -82,14 +82,16 @@ There is a failed replays log file `FailedReplays.txt` that is created in
 ```
 This file records the name of the replay and the status of the failed replays.
 
-# HOTS Logs Uploader
-To enable the uploader, check the `Enable Uploader` option.
+# Uploaders
+- There are two uploaders, a HOTS Logs uploader and a HotsApi uploader
+
+To enable a uploader, check the `Enable Uploader` option.
 - Replays will only be uploaded if the replay was successfully saved to the database
 - You may stop/start the upload feature at any time when parsing replays
 
 ### Latest Parsed Replay Date/Time
 Same as above in the parsing options.
-- Note: You can only have one Scan Date/Time Options checked. It is recommended to have the `Latest Uploaded Replay` option check in the HOTS Logs Uploader section if you are uploading replays.
+- Note: You can only have one Scan Date/Time Options checked. It is recommended to have a `Latest Uploaded Replay` option check in one of the uploader sections if you are uploading replays.
 
 ### Last Parsed Replay Date/Time
 Same as above in the parsing options.
@@ -103,6 +105,7 @@ Success | Uploaded successful
 Duplicate | Already uploaded
 Failed | Uploaded, but not a supported replay
 UploadError | Could not upload
-Maintenance | hotslogs.com is under maintenance
+Maintenance | host is under maintenance
 Uploading | In process of uploading 
 FileNotFound | Could not retrieve the status from hotslogs.com
+PreAlphaWipe | Very old/non-supported replay
