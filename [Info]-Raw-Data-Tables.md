@@ -16,7 +16,6 @@ All the data is displayed in tables and all the columns will be shown for each t
 Table | Description
 ----- | -----------
 Replays | All the saved replays, contains basic information - mapname, replay build and version, length of match
-HOTS Logs Uploads | Your replay files that you uploaded
 All Players | All the players in all the replays - battletags, battlenetid, and the amount of times you have seen the player
 Renamed Players | Old player battletags that have since changed
 Players Heroes | All the player's heroes and if they are able to use such hero
@@ -29,4 +28,6 @@ Match Team Experience | Time at which teams gained experience - experience inclu
 Match Team Objective | Time at which objectives occurred
 Match Messages | Messages that occurred in a match - messages includes chat, pings, abilities
 Match Awards | Awards that were given out at the end of the match
+HOTS Logs Uploads | Replay files that you uploaded to Hotslogs.com
+HotsApi Uploads | Replay files that you uploaded to HotsApi.net
 
