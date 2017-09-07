@@ -91,13 +91,13 @@ To enable a uploader, check the `Enable Uploader` option.
 
 ### Latest Parsed Replay Date/Time
 Same as above in the parsing options.
-- Note: You can only have one Scan Date/Time Options checked. It is recommended to have a `Latest Uploaded Replay` option check in one of the uploader sections if you are uploading replays.
+- Note: You can only have one Scan Date/Time Options checked. It is recommended to have a `Latest Uploaded Replay` option check in one of the uploader sections if you are uploading replays..
 
 ### Last Parsed Replay Date/Time
 Same as above in the parsing options.
 
 # Status
-There are 7 different statuses for the HOTS Logs upload.
+There are 7 different statuses.
 
 Status | Description
 ------ | -----------
