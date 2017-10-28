@@ -10,7 +10,7 @@ The file will list the Map and Heroes names and whether it could translate the n
 - If its [Auto], then the Hero/Map name was automatically translated
 - If its [Unknown], then this is what caused the translation exception
 
-**It is highly recommended to create in [issue](koliva8245/HeroesMatchTracker/issues) and let me know the [Auto] and [Unknown] names so I can get those added for future version of the application.**
+**It is highly recommended to create an [issue](koliva8245/HeroesMatchTracker/issues) and let me know the [Auto] and [Unknown] names so I can get those added for future version of the application.**
 
 ## Manually Updating Language Translations
 There is no need to wait for an update if you want those `TranslationException` replays to be parsed.  You can add the translations yourself.
