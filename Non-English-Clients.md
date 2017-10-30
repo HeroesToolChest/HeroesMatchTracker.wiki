@@ -22,7 +22,7 @@ Open up the `Xml` folder at
 %LocalAppData%\HeroesMatchTracker\app-<2.x.x>\Xml
 ```
 
-The two folders that are important are `Heroes` and `MapBackgrounds`
+The two folders that are important are `HeroBuilds` and `MapBackgrounds`
 
 ### Updating Hero Names
 - As of v2.5.0, hero names are translated by their unit name
