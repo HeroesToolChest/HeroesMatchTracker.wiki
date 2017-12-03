@@ -1,4 +1,4 @@
-Here you will be able to parse and save your replays the database.  Also available is a [HOTS Logs uploader](https://www.hotslogs.com/Default) and a [HotsApi](http://hotsapi.net/) uploader.
+Here you will be able to parse and save your replays the database.  Also available is a [HotsApi](http://hotsapi.net/) uploader.
 
 # Replays
 Clicking on `Re(Scan)` and then `Start` will start the replay parsing.
@@ -82,10 +82,8 @@ There is a failed replays log file `FailedReplays.txt` that is created in
 ```
 This file records the name of the replay and the status of the failed replays.
 
-# Uploaders
-- There are two uploaders, a HOTS Logs uploader and a HotsApi uploader
-
-To enable a uploader, check the `Enable Uploader` option.
+# Uploader
+To enable the uploader, check the `Enable Uploader` option.
 - Replays will only be uploaded if the replay was successfully saved to the database
 - You may stop/start the upload feature at any time when parsing replays
 
