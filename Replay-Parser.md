@@ -1,4 +1,4 @@
-Here you will be able to parse and save your replays the database.  Also available is a [HotsApi](http://hotsapi.net/) uploader.
+Here you will be able to parse and save your replays the database.  Also available is a [HotsApi](https://hotsapi.net/) uploader.  This uploader will automatically upload to [HotsLogs](https://www.hotslogs.com/Default) as well.
 
 # Replays
 Clicking on `Re(Scan)` and then `Start` will start the replay parsing.
