@@ -1,5 +1,5 @@
 ### **APPLYS TO VERSION 2.10.1 AND OLDER**
-**As of version 2.10.2, XML files no longer exists and cannot be edited.**
+**As of version 2.10.2, XML files no longer exists and cannot be edited. If you receive a `TranslationException` error, it is most likely a new hero.  Please wait for an application update.**
 ***
 
 
