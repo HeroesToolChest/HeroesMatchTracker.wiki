@@ -1,0 +1,13 @@
+- [Home](../wiki)
+- [Installation](../wiki/Installation)
+- [How to Use](../wiki/How-to-Use)
+- [Updates](../wiki/Updates)
+- Information
+  - [Replay Parser](../wiki/Replay-Parser)
+  - [Statistics](../wiki/Statistics)
+  - [Raw-Data-Tables](../wiki/Raw-Data-Tables)
+- Developer
+  - [Database-Migrations](../wiki/Database-Migrations)
+- Legacy (Old)
+  - [Non-English-Clients](../wiki/Non-English-Clients)
+  - [Updating-from-version-1-to-version-2](../wiki/Updating-from-version-1-to-version-2)
