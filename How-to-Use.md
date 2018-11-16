@@ -8,7 +8,7 @@ Go to the `Replay Parser` tab and click on `(Re)Scan`. This will scan the defaul
 - No need to wait until its finished parsing all the replays, you may use other parts of the application
 
 ### More Information
-For more detailed information about `Replays` and all its functionality, visit [[[Info] Replay Parser|[Info] Replay Parser]].
+For more detailed information about `Replays` and all its functionality, visit [[Replay Parser|Replay Parser]].
 
 ## View Matches
 Now that you've got some relays parsed you can now view the matches. Lets go to `Home` tab first.
