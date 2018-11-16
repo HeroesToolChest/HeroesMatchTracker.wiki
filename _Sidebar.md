@@ -5,9 +5,9 @@
 - Information
   - [Replay Parser](../wiki/Replay-Parser)
   - [Statistics](../wiki/Statistics)
-  - [Raw-Data-Tables](../wiki/Raw-Data-Tables)
+  - [Raw Data Tables](../wiki/Raw-Data-Tables)
 - Developer
-  - [Database-Migrations](../wiki/Database-Migrations)
+  - [Database Migrations](../wiki/Database-Migrations)
 - Legacy (Old)
-  - [Non-English-Clients](../wiki/Non-English-Clients)
-  - [Updating-from-version-1-to-version-2](../wiki/Updating-from-version-1-to-version-2)
+  - [Non English Clients](../wiki/Non-English-Clients)
+  - [Updating from version 1 to version 2](../wiki/Updating-from-version-1-to-version-2)
